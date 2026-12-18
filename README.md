@@ -41,10 +41,9 @@ Unlike standard CSV analyses, this project required building a robust pipeline t
   
 * **Concurrent Extraction:**
   
-    * Implemented `concurrent.futures.ThreadPoolExecutor` to multi-thread API requests, reducing data ingestion time by **70%**.
+    * Implemented `concurrent.futures.ThreadPoolExecutor` to run API requests in parallel, so the 8 indicators for 12 countries are fetched at the same time instead of one after another. 
   
-    * Handled pagination logic to ensure zero data loss across thousands of records.
-  
+    * Handled the API's pagination so that every page of results is retrieved for each country and indicator. 
 
   
 * **Statistical Outlier Detection (The IQR Method):**
